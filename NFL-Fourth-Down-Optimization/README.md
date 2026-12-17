@@ -9,7 +9,7 @@ An NFL coaching staff can use the decision chart as a framework for neutral game
 ## Data
 The dataset contains 155,579 plays from the 2022–2025 NFL seasons, including 16,301 fourth-down plays and 16,287 eligible fourth-down decisions after filtering. The source is [nflverse/nflverse-data](https://github.com/nflverse/nflverse-data) play-by-play releases.
 
-Required file: `Week8_fourth_down_pbp.csv`. The analysis uses the season, game and play identifiers, down, distance, field position, play type, EPA and field-goal or conversion outcomes. If the original course extract is not included, obtain an authorized copy or reconstruct matching inputs using the source; the public release is not necessarily identical to the supplied extract.
+Required file: `nfl_fourth_down_pbp.csv`. The analysis uses the season, game and play identifiers, down, distance, field position, play type, EPA and field-goal or conversion outcomes. If the original course extract is not included, obtain an authorized copy or reconstruct matching inputs using the source; the public release is not necessarily identical to the supplied extract.
 
 ## Methodology
 Fourth-down situations are grouped into nine field-position categories and six distance categories. Historical conversion probabilities are pooled by distance, and conditional EPA estimates are smoothed using 30 pseudo-observations to stabilize estimates in sparse situations. Expected points added (EPA) is compared across going for it, punting and kicking a field goal, with a maximum feasible field-goal distance of 65 yards. Break-even conversion probabilities and sensitivity to changes of ±2 percentage points are also evaluated.
