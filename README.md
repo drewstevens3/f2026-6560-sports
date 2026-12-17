@@ -1,5 +1,5 @@
 # f2026-6560-sports
-Showcasing DATA 6560 Graduate Sports Analytics Coursework 
+Sports analytics portfolio featuring statistical modeling, forecasting, decision optimization and player valuation.
 
 ## Drew Stevens | Sports Analytics Portfolio
 
@@ -7,7 +7,7 @@ This portfolio showcases four sports analytics projects spanning the Premier Lea
 
 ## About Me
 
-I'm currently pursuing my MBA with a concentration in Analytics at Fairfield University's Dolan School of Business. I also completed my undergraduate degree in Marketing and Business Analytics  at Fairfield University last year. I enjoy all sports analytics projects particularly covering NFL and NBA topics. 
+I'm currently pursuing my MBA with a concentration in Analytics at Fairfield University's Dolan School of Business. I also completed my undergraduate degree in Marketing and Business Analytics  at Fairfield University in May 2026. I enjoy all sports analytics projects particularly covering NFL and NBA topics. 
 
 ## Featured Projects
 
@@ -53,5 +53,5 @@ Project-level READMEs also document AI assistance and the methods used to check 
 
 ## Contact
 
-- **LinkedIn:** linkedin.com/in/drew-stevens-723225250
+- **LinkedIn:** https://www.linkedin.com/in/drew-stevens-723225250/
 - **Email:** andrew.stevens1@student.fairfield.edu
